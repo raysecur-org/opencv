@@ -43,14 +43,14 @@ See [this ticket](https://ray-secur.atlassian.net/browse/RAYS-56) for more infor
 ### Building
 
 WINDOWS 
-1. Clone this repository to the desired filesystem location.  The correct branch to be cloned is release/4.13.x which can be cloned directly using command : 
+1. Clone this repository to the desired filesystem location.  The correct branch to be cloned is release/4.13.0 which can be cloned directly using command : 
 ```
 git clone https://github.com/raysecur-org/opencv.git --branch release/4.13.0 --single-branch
 ```
 2. Create a "build" subfolder in the cloned directory
 3. Start cmake-gui and click "Browse Source..." and select the opencv clone directory
 4. Click "Browse Build" and select the build subfolder created at step 2.
-5. Click "Configure", select "Visual Studio 16 2019" as Generator and "x64" as platform, then click "Finish" and wait for CMake to detect the configuration
+5. Click "Configure", select "Visual Studio 18 2026" as Generator and "x64" as platform, then click "Finish" and wait for CMake to detect the configuration
 6. Use the Search box to find and set the following entries to the correct value :
 ```  
   BUILD_opencv_python3 to FALSE
